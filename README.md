@@ -3,14 +3,7 @@
 </h1>
 
 <p align="center">
-  <div class="tenor-gif-embed" data-postid="7719210105292383165" data-share-method="host" data-aspect-ratio="1.72897" data-width="100%">
-    <a href="https://tenor.com/view/ginger-cat-cat-jumping-cat-butterfly-cat-cat-playing-gif-7719210105292383165">
-      Ginger Cat Cat Jumping Sticker
-    </a>
-    from
-    <a href="https://tenor.com/search/ginger+cat-stickers">Ginger Cat Stickers</a>
-  </div> 
-  <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+  <img src="./cat.gif" width="250" alt="Ginger Cat Jumping"/>
 </p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF69B4&width=300&lines=About+Me" alt="About Me" />
