@@ -37,10 +37,11 @@ I have experience with Laravel, React Native, TypeScript, MySQL, and Python, whi
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=B388FF&width=300&lines=GitHub+Stats" alt="GitHub Stats" />
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=zefanyafelicita&show_icons=true&hide_border=true&title_color=FF69B4&icon_color=F4B400&text_color=444444&bg_color=FFF8FA" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zefanyafelicita&layout=compact&hide_border=true&title_color=FF69B4&text_color=444444&bg_color=FFF8FA" />
+<p align="center">
+  <img height="160" src="https://github-stats-extended.vercel.app/api?username=zefanyafelicita&show_icons=true&hide_border=true&title_color=FF69B4&icon_color=F4B400&text_color=444444&bg_color=FFF8FA" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zefanyafelicita&layout=compact&hide_border=true&title_color=FF69B4&text_color=444444&bg_color=FFF8FA" />
 </p>
+
 
 ---
 
